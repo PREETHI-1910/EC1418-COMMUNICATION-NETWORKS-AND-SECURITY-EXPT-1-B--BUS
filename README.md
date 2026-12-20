@@ -22,14 +22,17 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 # IP CONNECTIVITY TABLE
 
+<img width="1157" height="237" alt="image" src="https://github.com/user-attachments/assets/7eedc956-c6cd-4851-9100-766dd33ad16f" />
 
 
 # NETWORK DIAGRAM
+<img width="1600" height="796" alt="d54e61db-21c9-48fd-ae3c-278c6c36fcc7" src="https://github.com/user-attachments/assets/016e75d6-7964-4c06-9341-22a6da5d1746" />
 
 
 
 
 # OUTPUT
+<img width="1600" height="1131" alt="WhatsApp Image 2026-12-09 at 10 49 29 AM" src="https://github.com/user-attachments/assets/9478adbd-58e1-477a-b82c-2eb85f41097c" />
 
 
 # RESULT
